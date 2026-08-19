@@ -1,0 +1,97 @@
+.calculator-display {
+  background-color: var(--calculator-surface);
+  border-radius: var(--button-border-radius);
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px var(--calculator-shadow);
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.calculator-display.error {
+  background-color: #ffebee;
+  border: 2px solid var(--error-color);
+  min-height: 240px;
+}
+
+.display-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.2s ease;
+  min-height: 60px;
+}
+
+.display-row.main-display {
+  margin-bottom: 10px;
+}
+
+.display-row.secondary-display {
+  opacity: 0.6;
+  font-size: 0.9rem;
+}
+
+.display-row.secondary-display.active {
+  opacity: 1;
+  font-size: 1rem;
+}
+
+.display-label {
+  font-size: var(--font-size-label);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--calculator-text-light);
+  min-width: 35px;
+  flex-shrink: 0;
+}
+
+.display-value {
+  font-size: var(--font-size-display);
+  font-weight: 700;
+  color: var(--calculator-text);
+  text-align: right;
+  flex-grow: 1;
+  word-break: break-word;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  letter-spacing: 2px;
+  line-height: 1.4;
+  overflow-wrap: break-word;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.display-value.hex-value {
+  color: #d946a6;
+  font-weight: 800;
+}
+
+.error-message {
+  width: 100%;
+  text-align: center;
+  color: var(--error-color);
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+  .calculator-display {
+    min-height: 220px;
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+  
+  .display-row {
+    min-height: 55px;
+  }
+  
+  .display-value {
+    font-size: 1.8rem;
+  }
+}

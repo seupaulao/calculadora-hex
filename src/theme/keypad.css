@@ -1,0 +1,31 @@
+.calculator-keypad {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.keypad-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  width: 100%;
+}
+
+.keypad-grid .calc-button {
+  aspect-ratio: auto;
+  width: 100%;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+  .keypad-grid {
+    gap: 10px;
+  }
+}
+
+@media (min-width: 768px) {
+  .calculator-keypad {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,76 @@
+.calc-button {
+  border: none;
+  font-size: var(--font-size-button);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  color: var(--calculator-text);
+  min-height: var(--button-min-height);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.calc-button:active {
+  transform: scale(0.95);
+}
+
+.calc-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Botões numéricos */
+.numeric-button {
+  background-color: var(--calculator-button);
+  color: var(--calculator-text);
+  border-radius: var(--button-border-radius);
+  box-shadow: 0 4px 8px var(--calculator-shadow);
+}
+
+.numeric-button:hover:not(:disabled) {
+  background-color: #f9f0f5;
+  box-shadow: 0 6px 12px var(--calculator-shadow-dark);
+}
+
+.numeric-button:active:not(:disabled) {
+  box-shadow: 0 2px 4px var(--calculator-shadow);
+}
+
+/* Botões de operador */
+.operator-button {
+  background-color: var(--operator-background);
+  color: var(--operator-text);
+  border-radius: var(--operator-border-radius);
+  box-shadow: 0 4px 8px var(--calculator-shadow);
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.operator-button:hover:not(:disabled) {
+  background-color: #f5a8d4;
+  box-shadow: 0 6px 12px var(--calculator-shadow-dark);
+}
+
+.operator-button:active:not(:disabled) {
+  box-shadow: 0 2px 4px var(--calculator-shadow);
+}
+
+/* Botão AC específico */
+.clear-button {
+  background-color: #ff6b9d;
+}
+
+.clear-button:hover:not(:disabled) {
+  background-color: #ff5a8d;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+  .calc-button {
+    font-size: 1rem;
+    min-height: 48px;
+  }
+}

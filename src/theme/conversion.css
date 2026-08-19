@@ -1,0 +1,56 @@
+.conversion-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.conversion-button {
+  background-color: var(--calculator-button);
+  border: 2px solid #e0e0e0;
+  color: var(--calculator-text);
+  border-radius: var(--button-border-radius);
+  padding: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px var(--calculator-shadow);
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.conversion-button:hover {
+  border-color: var(--operator-background);
+  background-color: #f9f0f5;
+  box-shadow: 0 4px 8px var(--calculator-shadow);
+}
+
+.conversion-button.active {
+  background-color: var(--operator-background);
+  color: var(--operator-text);
+  border-color: var(--operator-background);
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(248, 180, 217, 0.4);
+}
+
+.conversion-button.active:active {
+  transform: scale(0.95);
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+  .conversion-buttons {
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  
+  .conversion-button {
+    font-size: 0.75rem;
+    min-height: 44px;
+  }
+}

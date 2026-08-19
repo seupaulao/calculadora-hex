@@ -1,0 +1,53 @@
+/* Estilos globais da calculadora */
+@import './index.css';
+@import './display.css';
+@import './buttons.css';
+@import './conversion.css';
+@import './keypad.css';
+@import './page.css';
+
+/* Reset de estilos Ionic se necessário */
+ion-content {
+  --padding-top: 0;
+  --padding-bottom: 0;
+  --padding-start: 0;
+  --padding-end: 0;
+}
+
+ion-app {
+  --background: var(--calculator-background);
+}
+
+/* Melhorias de tipografia */
+body {
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* Suporte a temas escuros opcional (não ativo por padrão) */
+@media (prefers-color-scheme: dark) {
+  /* Manter tema claro conforme solicitado */
+  :root {
+    --calculator-background: #fce7f3;
+    --calculator-surface: #fff7fb;
+  }
+}
+
+/* Melhorias de acessibilidade */
+:focus-visible {
+  outline: 2px solid var(--operator-background);
+  outline-offset: 2px;
+}
+
+/* Animação suave para transições */
+* {
+  transition-timing-function: ease-out;
+}
+
+/* Prevenir zoom em inputs no mobile */
+input,
+button,
+textarea,
+select {
+  font-size: 16px;
+}
